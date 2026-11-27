@@ -18,6 +18,7 @@ summary: 设置系统后，您可以管理Azure NetApp Files帐户、容量池�
 
 
 
+[[edit-a-volumes-size-and-tags]]
 == 编辑卷的大小和标签
 
 创建卷后，您可以随时修改其大小和标签。
@@ -31,6 +32,7 @@ summary: 设置系统后，您可以管理Azure NetApp Files帐户、容量池�
 
 
 
+[[change-the-volumes-service-level]]
 == 更改卷的服务级别
 
 创建卷后，只要目标容量池已经存在，您就可以随时更改服务级别。
@@ -47,6 +49,7 @@ summary: 设置系统后，您可以管理Azure NetApp Files帐户、容量池�
 
 
 
+[[manage-snapshot-copies]]
 == 管理 Snapshot 副本
 
 快照副本提供了卷的时间点副本。创建 Snapshot 副本、将数据还原到新卷以及删除 Snapshot 副本。
@@ -65,6 +68,7 @@ summary: 设置系统后，您可以管理Azure NetApp Files帐户、容量池�
 
 
 
+[[delete-volumes]]
 == 删除卷
 
 删除不再需要的卷。

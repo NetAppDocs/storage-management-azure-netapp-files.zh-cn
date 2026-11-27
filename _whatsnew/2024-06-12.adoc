@@ -4,6 +4,7 @@
 
 
 
+[[new-permission-required]]
 === 需要新的许可
 
 现在需要以下权限才能从BlueXP管理Azure NetApp Files卷：

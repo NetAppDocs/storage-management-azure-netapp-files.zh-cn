@@ -18,6 +18,7 @@ summary: 设置系统后，您可以创建Azure NetApp Files帐户、容量池�
 
 
 
+[[create-volumes]]
 == 创建卷
 
 您可以在新的或现有的Azure NetApp Files帐户中创建 NFS 或 SMB 卷。
@@ -72,6 +73,7 @@ image:screenshot-protocol-smb.png["设置 SMB 卷所需字段的屏幕截图。"
 
 
 
+[[mount-volumes]]
 == 挂载卷
 
 从NetApp Console中访问安装说明，以便您可以将卷安装到主机。

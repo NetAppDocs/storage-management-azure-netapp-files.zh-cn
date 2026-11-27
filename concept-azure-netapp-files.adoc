@@ -18,6 +18,7 @@ Azure NetApp Files使企业能够在 Azure 中迁移和运行其性能密集型�
 
 
 
+[[features]]
 == 功能
 
 * 对多种协议的支持使得 Linux 和 Windows 应用程序的“提升和转移”能够在 Azure 中无缝运行。
@@ -27,6 +28,7 @@ Azure NetApp Files使企业能够在 Azure 中迁移和运行其性能密集型�
 
 
 
+[[additional-features-in-the-netapp-console]]
 === NetApp Console中的其他功能
 
 * 直接从NetApp Console将 NFS 或 SMB 数据迁移到Azure NetApp Files。数据迁移由NetApp Copy and Sync提供支持。
@@ -41,6 +43,7 @@ https://docs.netapp.com/us-en/bluexp-classification/concept-cloud-compliance.htm
 
 
 
+[[netapp-console]]
 == NetApp Console
 
 可以通过NetApp Console访问Azure NetApp Files 。
@@ -53,6 +56,7 @@ NetApp Console提供企业级跨本地和云环境的NetApp存储和数据服务
 
 
 
+[[cost]]
 == 成本
 
 https://azure.microsoft.com/pricing/details/netapp/["查看Azure NetApp Files定价"^]
@@ -61,18 +65,21 @@ https://azure.microsoft.com/pricing/details/netapp/["查看Azure NetApp Files定
 
 
 
+[[supported-regions]]
 == 支持的区域
 
 https://bluexp.netapp.com/cloud-volumes-global-regions["查看受支持的 Azure 区域"^]
 
 
 
+[[getting-help]]
 == 获取帮助
 
 对于与Azure NetApp Files相关的技术支持问题，请使用 Azure 门户向 Microsoft 提交支持请求。选择关联的 Microsoft 订阅，然后选择“存储”下的“Azure NetApp Files”服务名称。提供创建 Microsoft 支持请求所需的其余信息。
 
 
 
+[[related-links]]
 == 相关链接
 
 * link:https://bluexp.netapp.com/azure-netapp-files["NetApp Console网站： Azure NetApp Files"^]

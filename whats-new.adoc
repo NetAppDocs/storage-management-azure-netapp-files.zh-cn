@@ -18,10 +18,12 @@ summary: 了解NetApp Console中Azure NetApp Files支持的新增功能。
 
 
 
+[[06-october-2025]]
 == 2025年10月6日
 
 
 
+[[bluexp-is-now-netapp-console]]
 === BlueXP现在是NetApp Console
 
 BlueXP已重新命名并重新设计，以更好地反映其在管理数据基础设施中的作用。
@@ -32,20 +34,24 @@ NetApp Console提供企业级跨本地和云环境的存储和数据服务的集
 
 
 
+[[13-january-2025]]
 == 2025年1月13日
 
 
 
+[[network-features-now-supported-in-bluexp]]
 === BlueXP现在支持网络功能
 
 从BlueXP配置Azure NetApp Files中的卷时，您现在可以指示网络功能。这与本机Azure NetApp Files中提供的功能一致。
 
 
 
+[[12-june-2024]]
 == 2024年6月12日
 
 
 
+[[new-permission-required]]
 === 需要新的许可
 
 现在需要以下权限才能从BlueXP管理Azure NetApp Files卷：
@@ -60,30 +66,36 @@ https://docs.netapp.com/us-en/bluexp-azure-netapp-files/task-set-up-azure-ad.htm
 
 
 
+[[22-april-2024]]
 == 2024年4月22日
 
 
 
+[[volume-templates-no-longer-supported]]
 === 不再支持卷模板
 
 您无法再从模板创建卷。此操作与BlueXP修复服务相关，但该服务不再可用。
 
 
 
+[[11-april-2021]]
 == 2021年4月11日
 
 
 
+[[support-for-volume-templates]]
 === 支持卷模板
 
 新的应用程序模板服务使您能够为Azure NetApp Files设置卷模板。模板应该使您的工作更轻松，因为某些卷参数已经在模板中定义，例如容量池、大小、协议、卷应驻留的 VNet 和子网等等。当一个参数已经预先定义时，您可以直接跳到下一个音量参数。
 
 
 
+[[8-march-2021]]
 == 2021年3月8日
 
 
 
+[[dynamically-change-service-levels]]
 === 动态改变服务级别
 
 您现在可以动态更改卷的服务级别以满足工作负载需求并优化成本。卷被移动到另一个容量池，但对卷没有影响。
@@ -92,10 +104,12 @@ https://docs.netapp.com/us-en/bluexp-azure-netapp-files/task-manage-volumes.html
 
 
 
+[[3-august-2020]]
 == 2020年8月3日
 
 
 
+[[azure-netapp-files-set-up-and-management]]
 === Azure NetApp Files设置和管理
 
 直接从 Cloud Manager 设置和管理Azure NetApp Files。创建Azure NetApp Files系统后，可以完成以下任务：
@@ -112,10 +126,12 @@ Cloud Manager 使您能够创建、删除和恢复卷快照。您还可以创建
 
 
 
+[[5-april-2020]]
 == 2020年4月5日
 
 
 
+[[data-migration-to-azure-netapp-files]]
 === 数据迁移到Azure NetApp Files
 
 您现在可以直接从 Cloud Manager 将 NFS 或 SMB 数据迁移到Azure NetApp Files 。数据同步由BlueXP copy and sync提供支持。
